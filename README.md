@@ -4,6 +4,9 @@
 
 ### Current projects
 
+#### [Primordia Ecosystem](https://github.com/parall3led/primordia-ecosystem)
+A 2D and 3D simulation comparing how agents survive on limited food through evolution or reinforcement learning.
+
 #### [Trajectory Lab](https://github.com/parall3led/mavlink-wasm-demo/tree/fix/wasm-replay-ci/trajectory-lab)
 A browser based workbench for exploring position error in visual inertial odometry and related robotics applications. It demonstrates how clock offsets, measurement noise, dropped samples, drift and alignment affect trajectory comparisons. It accepts CSV and TUM recordings and includes a small C++ and ROS 2 export adapter.
 
