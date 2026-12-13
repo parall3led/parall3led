@@ -1,17 +1,19 @@
 ## robotics and embedded software, with a focus on connecting sensors, estimation software and reliable testing.
 
-[Try the MAVLink demo](https://parall3led.github.io/mavlink-wasm-demo/) · [Explore Trajectory Lab](https://github.com/parall3led/mavlink-wasm-demo/tree/fix/wasm-replay-ci/trajectory-lab)
+### [Trajectory Lab](https://github.com/parall3led/mavlink-wasm-demo/tree/main/trajectory-lab)
 
-### Current projects
+Compare visual-inertial trajectories in the browser. Load CSV or TUM recordings and see how timing, drift and alignment affect position error.
 
-#### [Primordia Ecosystem](https://github.com/parall3led/primordia-ecosystem)
-A 2D and 3D simulation comparing how agents survive on limited food through evolution or reinforcement learning.
+### Sensors and embedded systems
 
-#### [Trajectory Lab](https://github.com/parall3led/mavlink-wasm-demo/tree/fix/wasm-replay-ci/trajectory-lab)
-A browser based workbench for exploring position error in visual inertial odometry and related robotics applications. It demonstrates how clock offsets, measurement noise, dropped samples, drift and alignment affect trajectory comparisons. It accepts CSV and TUM recordings and includes a small C++ and ROS 2 export adapter.
+- [OpenVINS + RealSense D455](https://github.com/parall3led/openvins-d455-macos) — Visual-inertial odometry on Apple Silicon.
+- [D455 Self-Calibration](https://github.com/parall3led/realsense-d455-selfcal) — Calibrate the camera with a live depth viewer on macOS.
+- [OVSS IMU Calibration](https://github.com/parall3led/ovss-imu-cal) — Estimate IMU noise from recorded sensor streams.
+- [MAVLink in the browser](https://github.com/parall3led/mavlink-wasm-demo) — Decode packets and plot flight paths with WebAssembly. [Try the demo](https://parall3led.github.io/mavlink-wasm-demo/)
+- [MAVLink on Arduino UNO Q](https://github.com/parall3led/mavlink-arduino-unoq) — Run the same C++ parser on Zephyr RTOS.
 
-#### [MAVLink in the browser](https://github.com/parall3led/mavlink-wasm-demo)
-A C++ MAVLink parser compiled to WebAssembly. The browser demo decodes recorded packets and plots the resulting path. The same parser is used on an [Arduino UNO Q](https://github.com/parall3led/mavlink-arduino-unoq). This project also documents a checksum mismatch found while comparing host and board behavior.
+### Simulation and learning
 
-#### [OpenVINS and the RealSense D455](https://github.com/parall3led/openvins-d455-macos/tree/fix/ovss-viewer-ci)
-Integration work connecting RealSense camera and IMU data to OpenVINS on Apple Silicon. Native macOS testing currently detects the camera but does not expose its motion sensor through the SDK build I tested. Linux camera bring-up and synchronized capture are in progress.
+- [Primordia Ecosystem](https://github.com/parall3led/primordia-ecosystem) — Compare evolution and reinforcement learning in 2D and 3D habitats.
+- [Argos Sensing](https://github.com/parall3led/argos-sensing) — Learn when to spend a limited sensing budget while navigating.
+- [Proteus Body](https://github.com/parall3led/proteus-body) — Test how a two-legged walker adapts to changes in its body.
